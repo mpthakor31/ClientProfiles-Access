@@ -1,1 +1,3 @@
 # approved device IDs
+# one Device ID per line
+DE8BFE78B5A9
